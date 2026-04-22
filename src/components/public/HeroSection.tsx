@@ -20,11 +20,19 @@ export function HeroSection() {
           <div className="flex items-center gap-4 mb-6 animate-fade-in group">
             <Logo showText={false} className="h-10 lg:h-12 bg-white/10 backdrop-blur-md p-2 rounded-xl border border-white/20" />
             <span className="bg-white/10 backdrop-blur-sm text-white text-xs font-medium px-4 py-1.5 rounded-full border border-white/20">
+<<<<<<< HEAD
               🏦 River Growth Pathway Microfinance
             </span>
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white leading-tight mb-6 animate-fade-in">
             <span className="text-secondary">Empowering</span> Rivers State <br />Through Smart Financial Growth
+=======
+              🏦 Rivers State's Premier Microfinance Bank
+            </span>
+          </div>
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white leading-tight mb-6 animate-fade-in">
+            Empowering Rivers State <br />Through Smart Financial Growth
+>>>>>>> ee41f2a27cde2f73727980a155dde8e972088d82
           </h1>
           <p className="text-lg md:text-xl text-white/80 mb-8 leading-relaxed max-w-lg animate-fade-in" style={{ animationDelay: "0.1s" }}>
             Experience seamless digital banking with RGP MF. Save, borrow, and grow your business with confidence in our community.

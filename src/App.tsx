@@ -16,12 +16,19 @@ import NewsPage from "./pages/NewsPage";
 import CareersPage from "./pages/CareersPage";
 import SavingsPage from "./pages/SavingsPage";
 import CheckingPage from "./pages/CheckingPage";
+<<<<<<< HEAD
 import CorporatePage from "./pages/CorporatePage";
 import AgencyPage from "./pages/AgencyPage";
 import PrivacyPage from "./pages/PrivacyPage";
 import TermsPage from "./pages/TermsPage";
 import CompliancePage from "./pages/CompliancePage";
 import CookiesPage from "./pages/CookiesPage";
+=======
+import PrivacyPage from "./pages/PrivacyPage";
+import TermsPage from "./pages/TermsPage";
+import CorporatePage from "./pages/CorporatePage";
+import AgencyPage from "./pages/AgencyPage";
+>>>>>>> ee41f2a27cde2f73727980a155dde8e972088d82
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -50,8 +57,11 @@ const App = () => (
             <Route path="/agency" element={<AgencyPage />} />
             <Route path="/privacy" element={<PrivacyPage />} />
             <Route path="/terms" element={<TermsPage />} />
+<<<<<<< HEAD
             <Route path="/compliance" element={<CompliancePage />} />
             <Route path="/cookies" element={<CookiesPage />} />
+=======
+>>>>>>> ee41f2a27cde2f73727980a155dde8e972088d82
             <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>
