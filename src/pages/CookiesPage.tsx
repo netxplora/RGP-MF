@@ -49,7 +49,11 @@ const CookiesPage = () => (
 
         <div className="max-w-4xl mx-auto space-y-12 mb-20">
           {cookieTypes.map((cookie, idx) => (
+<<<<<<< HEAD
             <div key={idx} className="flex flex-col sm:flex-row gap-6 p-8 rounded-3xl bg-surface border border-border hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20 transition-all duration-300">
+=======
+            <div key={idx} className="flex flex-col sm:flex-row gap-6 p-8 rounded-3xl bg-surface border border-border">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <div className="h-16 w-16 rounded-2xl bg-primary/10 flex items-center justify-center shrink-0">
                 <cookie.icon className="h-8 w-8 text-primary" />
               </div>

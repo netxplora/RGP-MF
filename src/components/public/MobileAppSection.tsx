@@ -5,7 +5,11 @@ export function MobileAppSection() {
   return (
     <section className="py-24 overflow-hidden">
       <div className="container">
+<<<<<<< HEAD
         <div className="relative bg-card rounded-[3rem] border border-border/50 shadow-2xl overflow-hidden transition-all duration-300 hover:border-secondary/30 hover:shadow-secondary/20">
+=======
+        <div className="relative bg-card rounded-[3rem] border border-border/50 shadow-2xl overflow-hidden">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
           {/* Decorative background elements */}
           <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/5 rounded-full -mr-64 -mt-64 blur-[100px]" />
           <div className="absolute bottom-0 left-0 w-[300px] h-[300px] bg-secondary/10 rounded-full -ml-32 -mb-32 blur-[80px]" />
@@ -47,7 +51,11 @@ export function MobileAppSection() {
                 </div>
               </div>
 
+<<<<<<< HEAD
               <div className="flex items-center gap-6 mb-10 p-4 rounded-2xl bg-muted/30 border border-border/50 w-fit transition-all duration-300 hover:border-secondary/30 hover:shadow-lg hover:shadow-secondary/20">
+=======
+              <div className="flex items-center gap-6 mb-10 p-4 rounded-2xl bg-muted/30 border border-border/50 w-fit">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <div className="flex -space-x-3">
                   {[1, 2, 3, 4].map((i) => (
                     <div key={i} className="h-10 w-10 rounded-full border-2 border-card bg-muted flex items-center justify-center overflow-hidden">
@@ -187,7 +195,11 @@ export function MobileAppSection() {
                 </div>
 
                 {/* Floating indicator */}
+<<<<<<< HEAD
                 <div className="absolute -right-8 top-1/2 -translate-y-1/2 bg-white/90 backdrop-blur-md p-5 rounded-[2rem] border border-border shadow-2xl space-y-3 z-50 transform transition-all duration-300 hover:scale-110 hover:border-secondary/30 hover:shadow-secondary/20 hidden md:block">
+=======
+                <div className="absolute -right-8 top-1/2 -translate-y-1/2 bg-white/90 backdrop-blur-md p-5 rounded-[2rem] border border-border shadow-2xl space-y-3 z-50 transform hover:scale-110 transition-transform hidden md:block">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                   <div className="flex items-center gap-3">
                     <div className="h-10 w-10 rounded-full bg-emerald-500 text-white flex items-center justify-center animate-pulse">
                       <ArrowDownLeft className="h-6 w-6" />

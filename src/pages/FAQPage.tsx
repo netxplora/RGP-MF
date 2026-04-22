@@ -85,7 +85,11 @@ const FAQPage = () => {
             <div className="space-y-4">
               {filteredFaqs.length > 0 ? (
                 filteredFaqs.map(({ q, a }, i) => (
+<<<<<<< HEAD
                   <div key={i} className="group border border-border/50 rounded-2xl bg-card overflow-hidden transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+                  <div key={i} className="group border border-border/50 rounded-2xl bg-card overflow-hidden transition-all duration-300 hover:shadow-md hover:border-primary/20">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                     <button
                       className="w-full flex items-center justify-between p-6 md:p-8 text-left transition-colors"
                       onClick={() => setOpenIndex(openIndex === i ? null : i)}
@@ -111,7 +115,11 @@ const FAQPage = () => {
             </div>
 
             {/* Need More Assistance */}
+<<<<<<< HEAD
             <div className="mt-20 p-8 md:p-12 rounded-[2.5rem] bg-surface border border-border flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+            <div className="mt-20 p-8 md:p-12 rounded-[2.5rem] bg-surface border border-border flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <div>
                 <h3 className="text-2xl font-bold text-foreground mb-2">Still have questions?</h3>
                 <p className="text-muted-foreground">Our team of financial specialists is available 24/7 to provide assistance.</p>

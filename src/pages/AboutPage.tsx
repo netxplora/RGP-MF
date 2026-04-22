@@ -50,7 +50,11 @@ const AboutPage = () => {
               </div>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<<<<<<< HEAD
               <div className="bg-primary/5 rounded-2xl p-8 border border-primary/10 transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+              <div className="bg-primary/5 rounded-2xl p-8 border border-primary/10">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <div className="h-10 w-10 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
                   <Target className="h-5 w-5 text-primary" />
                 </div>
@@ -59,7 +63,11 @@ const AboutPage = () => {
                   To provide accessible, affordable, and sustainable financial services that enable individuals and micro-enterprises to build wealth and achieve economic security.
                 </p>
               </div>
+<<<<<<< HEAD
               <div className="bg-primary/5 rounded-2xl p-8 border border-primary/10 transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+              <div className="bg-primary/5 rounded-2xl p-8 border border-primary/10">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <div className="h-10 w-10 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
                   <Eye className="h-5 w-5 text-primary" />
                 </div>
@@ -81,7 +89,11 @@ const AboutPage = () => {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {values.map(({ icon: Icon, title, description }) => (
+<<<<<<< HEAD
               <div key={title} className="bg-card rounded-xl p-8 border transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+              <div key={title} className="bg-card rounded-xl p-8 border hover:shadow-lg transition-all duration-300">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <div className="h-14 w-14 rounded-full bg-primary/10 flex items-center justify-center mb-6">
                   <Icon className="h-7 w-7 text-primary" />
                 </div>
@@ -111,7 +123,11 @@ const AboutPage = () => {
               { label: "Banking Agents", value: "2,500+" },
               { label: "Community Projects", value: "150+" },
             ].map(({ label, value }) => (
+<<<<<<< HEAD
               <div key={label} className="p-8 bg-surface rounded-2xl text-center border transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+              <div key={label} className="p-8 bg-surface rounded-2xl text-center border">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <div className="text-3xl md:text-4xl font-bold text-primary mb-2">{value}</div>
                 <div className="text-sm font-medium text-muted-foreground uppercase tracking-wider">{label}</div>
               </div>
@@ -158,7 +174,11 @@ const AboutPage = () => {
               { title: "Empowerment", desc: "Equipping our customers with the tools they need to achieve financial independence." },
               { title: "Inclusion", desc: "Banking for everyone, regardless of background or financial status." }
             ].map(({ title, desc }) => (
+<<<<<<< HEAD
               <div key={title} className="p-8 rounded-2xl bg-white/5 border border-white/10 transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+              <div key={title} className="p-8 rounded-2xl bg-white/5 border border-white/10">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <h3 className="text-xl font-bold mb-3">{title}</h3>
                 <p className="text-white/60 text-sm">{desc}</p>
               </div>

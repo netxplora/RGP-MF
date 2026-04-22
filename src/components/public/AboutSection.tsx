@@ -19,7 +19,11 @@ export function AboutSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {values.map(({ icon: Icon, title, description }) => (
+<<<<<<< HEAD
             <div key={title} className="bg-card rounded-xl p-8 shadow-sm border transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+            <div key={title} className="bg-card rounded-xl p-8 shadow-sm border hover:shadow-md transition-shadow">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
                 <Icon className="h-6 w-6 text-primary" />
               </div>

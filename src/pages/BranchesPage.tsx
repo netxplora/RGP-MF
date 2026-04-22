@@ -97,7 +97,11 @@ const BranchesPage = () => {
                     className={`p-6 rounded-2xl border transition-all duration-300 cursor-pointer ${
                       selectedBranch.id === branch.id 
                       ? "bg-primary/5 border-primary shadow-md ring-1 ring-primary/20" 
+<<<<<<< HEAD
                       : "bg-card border-border shadow-sm hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20 transition-all duration-300"
+=======
+                      : "bg-card hover:bg-muted/30 border-border shadow-sm"
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                     }`}
                     onClick={() => handleViewOnMap(branch)}
                   >
@@ -156,7 +160,11 @@ const BranchesPage = () => {
 
             {/* Global Map Card */}
             <div className="lg:col-span-7 sticky top-24 h-fit" ref={mapRef}>
+<<<<<<< HEAD
               <div className="bg-card rounded-3xl border border-border overflow-hidden shadow-2xl transition-all duration-300 hover:border-secondary/30 hover:shadow-secondary/20 hover:shadow-2xl">
+=======
+              <div className="bg-card rounded-3xl border border-border overflow-hidden shadow-2xl">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <div className="p-6 border-b bg-muted/20">
                   <h3 className="font-bold text-foreground flex items-center gap-2">
                     <MapPin className="h-5 w-5 text-primary" /> 
@@ -222,7 +230,11 @@ const BranchesPage = () => {
                 ))}
               </div>
             </div>
+<<<<<<< HEAD
             <div className="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 transition-all duration-300 hover:border-secondary/30 hover:shadow-2xl hover:shadow-secondary/20">
+=======
+            <div className="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                <h3 className="text-xl font-bold mb-4">Upcoming Locations</h3>
                <p className="text-sm text-white/60 mb-6">We're expanding rapidly to reach more communities. Watch out for our new branches opening soon in:</p>
                <ul className="space-y-4">

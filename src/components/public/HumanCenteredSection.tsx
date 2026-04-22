@@ -63,7 +63,11 @@ export function HumanCenteredSection() {
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 mb-10">
                 {pillars.map(({ icon: Icon, title, description }) => (
+<<<<<<< HEAD
                   <div key={title} className="group p-4 rounded-2xl transition-all duration-300 hover:bg-white hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20 border border-transparent">
+=======
+                  <div key={title} className="group">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                     <div className="h-10 w-10 rounded-xl bg-primary/5 flex items-center justify-center mb-4 group-hover:bg-primary transition-colors duration-300">
                       <Icon className="h-5 w-5 text-primary group-hover:text-white transition-colors duration-300" />
                     </div>

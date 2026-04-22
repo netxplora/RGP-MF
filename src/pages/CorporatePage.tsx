@@ -56,7 +56,11 @@ const CorporatePage = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {solutions.map((item, idx) => (
+<<<<<<< HEAD
               <div key={idx} className="group p-8 md:p-12 rounded-[2.5rem] bg-card border border-border/50 transition-all duration-500 hover:border-secondary/30 hover:shadow-2xl hover:shadow-secondary/20">
+=======
+              <div key={idx} className="group p-8 md:p-12 rounded-[2.5rem] bg-card border border-border/50 hover:border-primary/20 hover:shadow-2xl hover:shadow-primary/5 transition-all duration-500">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <div className="h-16 w-16 rounded-2xl bg-primary/10 flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500">
                   <item.icon className="h-8 w-8 text-primary" />
                 </div>
@@ -78,7 +82,11 @@ const CorporatePage = () => {
               <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-8 font-serif">The RGP MF Corporate Advantage</h2>
               <div className="grid sm:grid-cols-2 gap-6">
                 {benefits.map((benefit, idx) => (
+<<<<<<< HEAD
                   <div key={idx} className="flex items-center gap-4 p-4 rounded-2xl bg-card border border-border transition-all duration-300 hover:border-secondary/30 hover:shadow-lg hover:shadow-secondary/20">
+=======
+                  <div key={idx} className="flex items-center gap-4 p-4 rounded-2xl bg-card border border-border">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                     <CheckCircle2 className="h-6 w-6 text-emerald-500 shrink-0" />
                     <span className="text-sm font-bold text-foreground">{benefit}</span>
                   </div>
@@ -120,21 +128,37 @@ const CorporatePage = () => {
                  <div className="hidden lg:block">
                     <div className="grid grid-cols-2 gap-6">
                        <div className="space-y-6 pt-12">
+<<<<<<< HEAD
                           <div className="aspect-square bg-white/5 rounded-3xl border border-white/10 p-8 flex flex-col justify-center text-center transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
                              <p className="text-3xl font-bold">24H</p>
                              <p className="text-xs text-secondary uppercase font-bold tracking-widest mt-2">Decision Speed</p>
                           </div>
                           <div className="aspect-square bg-white/5 rounded-3xl border border-white/10 p-8 flex flex-col justify-center text-center transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+                          <div className="aspect-square bg-white/5 rounded-3xl border border-white/10 p-8 flex flex-col justify-center text-center">
+                             <p className="text-3xl font-bold">24H</p>
+                             <p className="text-xs text-secondary uppercase font-bold tracking-widest mt-2">Decision Speed</p>
+                          </div>
+                          <div className="aspect-square bg-white/5 rounded-3xl border border-white/10 p-8 flex flex-col justify-center text-center">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                              <p className="text-3xl font-bold">2.5%</p>
                              <p className="text-xs text-secondary uppercase font-bold tracking-widest mt-2">Starting Rates</p>
                           </div>
                        </div>
                        <div className="space-y-6">
+<<<<<<< HEAD
                           <div className="aspect-square bg-white/5 rounded-3xl border border-white/10 p-8 flex flex-col justify-center text-center transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
                              <p className="text-3xl font-bold">₦100M+</p>
                              <p className="text-xs text-secondary uppercase font-bold tracking-widest mt-2">Facility Limits</p>
                           </div>
                           <div className="aspect-square bg-white/5 rounded-3xl border border-white/10 p-8 flex flex-col justify-center text-center transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+                          <div className="aspect-square bg-white/5 rounded-3xl border border-white/10 p-8 flex flex-col justify-center text-center">
+                             <p className="text-3xl font-bold">₦100M+</p>
+                             <p className="text-xs text-secondary uppercase font-bold tracking-widest mt-2">Facility Limits</p>
+                          </div>
+                          <div className="aspect-square bg-white/5 rounded-3xl border border-white/10 p-8 flex flex-col justify-center text-center">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                              <p className="text-3xl font-bold">Global</p>
                              <p className="text-xs text-secondary uppercase font-bold tracking-widest mt-2">Settlements</p>
                           </div>

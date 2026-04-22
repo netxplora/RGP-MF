@@ -46,7 +46,11 @@ export function WhyChooseUsSection() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
           {reasons.map(({ icon: Icon, title, description }) => (
+<<<<<<< HEAD
             <div key={title} className="text-center group p-6 rounded-3xl hover:bg-white border border-transparent hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20 transition-all duration-300">
+=======
+            <div key={title} className="text-center group p-6 rounded-3xl hover:bg-white hover:shadow-xl transition-all duration-300">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <div className="h-16 w-16 rounded-[1.5rem] bg-primary/5 flex items-center justify-center mx-auto mb-6 group-hover:bg-primary transition-colors duration-300">
                 <Icon className="h-8 w-8 text-primary group-hover:text-white transition-colors duration-300" />
               </div>

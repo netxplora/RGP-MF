@@ -94,7 +94,11 @@ const TermsPage = () => (
                 {section.subsections && (
                   <div className="grid md:grid-cols-1 lg:grid-cols-3 gap-6 mt-8">
                     {section.subsections.map((sub, sidx) => (
+<<<<<<< HEAD
                       <div key={sidx} className="p-6 rounded-2xl bg-surface border border-border transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+                      <div key={sidx} className="p-6 rounded-2xl bg-surface border border-border group-hover:border-primary/20 transition-colors">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                         <h4 className="font-bold text-foreground mb-3">{sub.subtitle}</h4>
                         <p className="text-sm text-muted-foreground leading-relaxed">{sub.text}</p>
                       </div>

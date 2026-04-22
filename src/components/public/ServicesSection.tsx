@@ -56,7 +56,11 @@ export function ServicesSection() {
             <Link
               key={title}
               to={link}
+<<<<<<< HEAD
               className="group bg-card rounded-2xl p-8 border border-border/50 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20 transition-all duration-300 flex flex-col"
+=======
+              className="group bg-card rounded-2xl p-8 border border-border/50 hover:border-primary/20 hover:shadow-xl transition-all duration-300 flex flex-col"
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
             >
               <div className="h-12 w-12 rounded-xl bg-primary/5 flex items-center justify-center mb-5 group-hover:bg-primary transition-colors duration-300">
                 <Icon className="h-6 w-6 text-primary group-hover:text-white transition-colors duration-300" />

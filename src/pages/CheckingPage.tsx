@@ -108,10 +108,17 @@ const CheckingPage = () => (
           {checkingProducts.map((product) => (
             <div
               key={product.name}
+<<<<<<< HEAD
               className={`rounded-xl border p-8 flex flex-col transition-all duration-300 ${
                 product.highlighted
                   ? "bg-primary text-primary-foreground border-primary shadow-lg scale-[1.02] hover:shadow-2xl hover:shadow-secondary/20 hover:border-secondary/30"
                   : "bg-card hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20"
+=======
+              className={`rounded-xl border p-8 flex flex-col ${
+                product.highlighted
+                  ? "bg-primary text-primary-foreground border-primary shadow-lg scale-[1.02]"
+                  : "bg-card"
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               }`}
             >
               <h3

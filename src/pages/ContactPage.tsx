@@ -64,7 +64,11 @@ const ContactPage = () => {
                 <p className="text-muted-foreground mb-8">Stop by our headquarters for a one-on-one consultation with our banking experts.</p>
                 
                 <div className="space-y-6">
+<<<<<<< HEAD
                   <div className="flex gap-4 p-4 rounded-2xl bg-muted/30 border border-border/50 transition-all duration-300 hover:border-secondary/30 hover:shadow-lg hover:shadow-secondary/20">
+=======
+                  <div className="flex gap-4 p-4 rounded-2xl bg-muted/30 border border-border/50">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                     <div className="h-10 w-10 rounded-xl bg-primary flex items-center justify-center shrink-0">
                       <MapPin className="h-5 w-5 text-white" />
                     </div>
@@ -74,7 +78,11 @@ const ContactPage = () => {
                     </div>
                   </div>
                   
+<<<<<<< HEAD
                   <div className="flex gap-4 p-4 rounded-2xl bg-muted/30 border border-border/50 transition-all duration-300 hover:border-secondary/30 hover:shadow-lg hover:shadow-secondary/20">
+=======
+                  <div className="flex gap-4 p-4 rounded-2xl bg-muted/30 border border-border/50">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                     <div className="h-10 w-10 rounded-xl bg-primary flex items-center justify-center shrink-0">
                       <Phone className="h-5 w-5 text-white" />
                     </div>
@@ -84,7 +92,11 @@ const ContactPage = () => {
                     </div>
                   </div>
                   
+<<<<<<< HEAD
                   <div className="flex gap-4 p-4 rounded-2xl bg-muted/30 border border-border/50 transition-all duration-300 hover:border-secondary/30 hover:shadow-lg hover:shadow-secondary/20">
+=======
+                  <div className="flex gap-4 p-4 rounded-2xl bg-muted/30 border border-border/50">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                     <div className="h-10 w-10 rounded-xl bg-primary flex items-center justify-center shrink-0">
                       <Clock className="h-5 w-5 text-white" />
                     </div>
@@ -96,7 +108,11 @@ const ContactPage = () => {
                 </div>
               </div>
 
+<<<<<<< HEAD
               <div className="p-8 rounded-3xl bg-primary text-white transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+              <div className="p-8 rounded-3xl bg-primary text-white">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <ShieldAlert className="h-8 w-8 mb-4 text-secondary" />
                 <h3 className="text-xl font-bold mb-2">Report Fraud</h3>
                 <p className="text-sm text-white/70 mb-4">Think your account is compromised? Call our emergency line immediately.</p>
@@ -105,7 +121,11 @@ const ContactPage = () => {
             </div>
 
             {/* Form Column */}
+<<<<<<< HEAD
             <div className="lg:col-span-2 bg-card rounded-3xl border border-border p-8 md:p-12 shadow-sm transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+            <div className="lg:col-span-2 bg-card rounded-3xl border border-border p-8 md:p-12 shadow-sm">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <div className="mb-10">
                 <h2 className="text-3xl font-bold text-foreground mb-4 font-serif">Send Us a Message</h2>
                 <p className="text-muted-foreground">Fill out the form below and the relevant department will review your request.</p>
@@ -169,7 +189,11 @@ const ContactPage = () => {
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             {departments.map((dept) => (
+<<<<<<< HEAD
               <div key={dept.name} className="bg-card p-8 rounded-3xl border border-border transition-all duration-300 group hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+              <div key={dept.name} className="bg-card p-8 rounded-3xl border border-border hover:border-primary transition-colors group">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <div className="h-12 w-12 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
                   <LifeBuoy className="h-6 w-6 text-primary group-hover:text-white" />
                 </div>

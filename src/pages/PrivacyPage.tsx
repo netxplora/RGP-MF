@@ -108,7 +108,11 @@ const PrivacyPage = () => (
                 {section.subsections && (
                   <div className="grid md:grid-cols-2 gap-6 mt-8">
                     {section.subsections.map((sub, sidx) => (
+<<<<<<< HEAD
                       <div key={sidx} className="p-6 rounded-2xl bg-surface border border-border transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+                      <div key={sidx} className="p-6 rounded-2xl bg-surface border border-border group-hover:border-primary/20 transition-colors">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                         <h4 className="font-bold text-foreground mb-3">{sub.subtitle}</h4>
                         <p className="text-sm text-muted-foreground leading-relaxed">{sub.text}</p>
                       </div>
@@ -130,7 +134,11 @@ const PrivacyPage = () => (
             ))}
           </div>
 
+<<<<<<< HEAD
           <div className="mt-24 p-12 rounded-[3rem] bg-[#0A2342] text-white text-center relative overflow-hidden transition-all duration-300 hover:border-secondary/30 hover:shadow-2xl hover:shadow-secondary/20 border border-transparent">
+=======
+          <div className="mt-24 p-12 rounded-[3rem] bg-[#0A2342] text-white text-center relative overflow-hidden">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
             <div className="relative z-10">
               <h3 className="text-2xl font-bold mb-4">Security at Scale</h3>
               <p className="text-white/60 mb-8 max-w-xl mx-auto">Our security systems are monitored 24/7 by a dedicated team of cybersecurity experts to ensure your peace of mind.</p>

@@ -43,7 +43,11 @@ const SavingsPage = () => (
         <p className="text-muted-foreground text-center mb-12 max-w-2xl mx-auto">Pick the account that fits your financial goals, from daily growth to long-term wealth building.</p>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {savingsProducts.map((product) => (
+<<<<<<< HEAD
             <div key={product.name} className={`rounded-2xl border p-8 flex flex-col transition-all duration-300 ${product.highlighted ? "bg-primary text-primary-foreground border-primary shadow-lg scale-[1.02] hover:shadow-secondary/20 hover:shadow-2xl" : "bg-card hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20"}`}>
+=======
+            <div key={product.name} className={`rounded-2xl border p-8 flex flex-col transition-all duration-300 hover:shadow-xl ${product.highlighted ? "bg-primary text-primary-foreground border-primary shadow-lg scale-[1.02]" : "bg-card"}`}>
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <h3 className={`text-xl font-bold mb-1 ${product.highlighted ? "" : "text-foreground"}`}>{product.name}</h3>
               <div className="mb-4">
                 <span className={`text-4xl font-black ${product.highlighted ? "" : "text-primary"}`}>{product.rate}</span>

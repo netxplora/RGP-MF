@@ -39,7 +39,11 @@ const CareersPage = () => {
           
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {perks.map(({ icon: Icon, title, description }) => (
+<<<<<<< HEAD
               <div key={title} className="bg-card rounded-3xl border border-border p-8 text-center transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+              <div key={title} className="bg-card rounded-3xl border border-border p-8 text-center hover:border-primary transition-all duration-300">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <div className="h-16 w-16 rounded-2xl bg-primary/10 flex items-center justify-center mx-auto mb-6 group-hover:bg-primary transition-colors">
                   <Icon className="h-8 w-8 text-primary group-hover:text-white" />
                 </div>
@@ -87,7 +91,11 @@ const CareersPage = () => {
               
               <div className="space-y-6">
                 {openings.map((job) => (
+<<<<<<< HEAD
                   <div key={job.title} className="bg-card rounded-2xl border border-border p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 transition-all duration-300 border-l-4 hover:border-l-secondary hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20 group">
+=======
+                  <div key={job.title} className="bg-card rounded-2xl border border-border p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 hover:shadow-lg transition-all duration-300 border-l-4 hover:border-l-primary">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                     <div className="space-y-2">
                       <h3 className="text-xl font-bold text-foreground">{job.title}</h3>
                       <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
@@ -101,7 +109,11 @@ const CareersPage = () => {
                 ))}
               </div>
               
+<<<<<<< HEAD
               <div className="mt-12 p-8 rounded-3xl bg-surface border border-border text-center transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+              <div className="mt-12 p-8 rounded-3xl bg-surface border border-border text-center">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <h3 className="text-xl font-bold mb-2">Don't see a fit?</h3>
                 <p className="text-muted-foreground mb-6">Send your CV to <span className="text-primary font-bold">careers@rgpmf.com</span> for future consideration.</p>
                 <Button variant="outline">Join Talent Pool</Button>

@@ -31,7 +31,11 @@ const ServicesPage = () => {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.map(({ icon: Icon, title, description, highlights, link }) => (
+<<<<<<< HEAD
               <div key={title} className="bg-card rounded-xl p-8 border transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+              <div key={title} className="bg-card rounded-xl p-8 border hover:shadow-lg transition-all duration-300">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6">
                   <Icon className="h-6 w-6 text-primary" />
                 </div>
@@ -81,7 +85,11 @@ const ServicesPage = () => {
               </div>
             </div>
             <div className="relative">
+<<<<<<< HEAD
               <div className="bg-white/10 backdrop-blur-3xl rounded-3xl p-8 border border-white/20 transition-all duration-300 hover:border-secondary/30 hover:shadow-2xl hover:shadow-secondary/20">
+=======
+              <div className="bg-white/10 backdrop-blur-3xl rounded-3xl p-8 border border-white/20">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <blockquote className="text-2xl font-light italic mb-6">
                   "RGP MF didn't just give me a loan; they gave me a path to expand my grocery store. Today, I employ three people and serve my entire neighborhood."
                 </blockquote>

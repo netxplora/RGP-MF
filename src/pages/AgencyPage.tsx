@@ -57,7 +57,11 @@ const AgencyPage = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {agentBenefits.map((item, idx) => (
+<<<<<<< HEAD
               <div key={idx} className="group p-8 rounded-3xl bg-card border border-border/50 transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+              <div key={idx} className="group p-8 rounded-3xl bg-card border border-border/50 hover:border-primary/20 hover:shadow-xl transition-all duration-300">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <div className="h-12 w-12 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
                   <item.icon className="h-6 w-6 text-primary group-hover:text-white" />
                 </div>
@@ -119,7 +123,11 @@ const AgencyPage = () => {
                    { step: "02", title: "KYC Review", text: "Provide basic business documentation for a quick 24-hour verification by our team." },
                    { step: "03", title: "Get Deployed", text: "Receive your toolkit, POS device, and training. You're ready to start earning!" },
                 ].map((item, idx) => (
+<<<<<<< HEAD
                    <div key={idx} className="relative p-8 rounded-3xl bg-surface border border-border transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+                   <div key={idx} className="relative p-8 rounded-3xl bg-surface border border-border">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                       <span className="text-5xl font-black text-primary/5 absolute top-4 right-8 select-none">{item.step}</span>
                       <h4 className="text-xl font-bold text-foreground mb-4">{item.title}</h4>
                       <p className="text-muted-foreground text-sm leading-relaxed">{item.text}</p>
@@ -128,7 +136,11 @@ const AgencyPage = () => {
              </div>
              
              <div className="pt-12">
+<<<<<<< HEAD
                 <div className="p-12 rounded-[3.5rem] bg-[#0A2342] text-white relative overflow-hidden text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-8 transition-all duration-300 hover:border-secondary/30 hover:shadow-2xl hover:shadow-secondary/20">
+=======
+                <div className="p-12 rounded-[3.5rem] bg-[#0A2342] text-white relative overflow-hidden text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-8">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                    <div className="relative z-10">
                       <h3 className="text-3xl font-bold mb-4">Join 2,500+ Active Agents</h3>
                       <p className="text-white/60">Become a pillar of financial inclusion in Rivers State.</p>

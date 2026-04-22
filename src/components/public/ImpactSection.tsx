@@ -22,7 +22,11 @@ export function ImpactSection() {
         
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
           {stats.map(({ value, label, sub }) => (
+<<<<<<< HEAD
             <div key={label} className="group p-8 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-secondary/30 hover:shadow-2xl hover:shadow-secondary/20 transition-all duration-300 text-center">
+=======
+            <div key={label} className="group p-8 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-secondary/30 transition-all duration-300 text-center">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <p className="text-4xl md:text-5xl font-bold text-white mb-3 tracking-tight group-hover:scale-110 transition-transform duration-300">{value}</p>
               <p className="text-sm font-bold text-secondary uppercase tracking-wider mb-2">{label}</p>
               <p className="text-xs text-white/50 leading-relaxed font-medium">{sub}</p>

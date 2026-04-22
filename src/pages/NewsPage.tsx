@@ -31,7 +31,11 @@ const NewsPage = () => {
           {/* Featured Article */}
           <div className="mb-20">
             <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-8 text-center lg:text-left">Featured Story</h2>
+<<<<<<< HEAD
             <div className="grid lg:grid-cols-2 gap-12 items-center bg-card rounded-[2.5rem] border border-border overflow-hidden p-4 md:p-8 lg:p-0 transition-all duration-300 hover:border-secondary/30 hover:shadow-2xl hover:shadow-secondary/20">
+=======
+            <div className="grid lg:grid-cols-2 gap-12 items-center bg-card rounded-[2.5rem] border border-border overflow-hidden p-4 md:p-8 lg:p-0">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <div className="aspect-[16/10] lg:aspect-square overflow-hidden lg:rounded-none rounded-2xl">
                 <img src={featured.image} alt={featured.title} className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
               </div>
@@ -56,7 +60,11 @@ const NewsPage = () => {
             <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-12">Latest Updates</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
               {remaining.map((article) => (
+<<<<<<< HEAD
                 <article key={article.id} className="flex flex-col h-full bg-card rounded-3xl border border-border group transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+                <article key={article.id} className="flex flex-col h-full bg-card rounded-3xl border border-border group hover:border-primary transition-all duration-300">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                   <div className="aspect-video overflow-hidden rounded-t-3xl border-b border-border">
                     <img src={article.image} alt={article.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                   </div>
@@ -81,7 +89,11 @@ const NewsPage = () => {
       {/* Newsletter Signup */}
       <section className="py-20 lg:py-32 bg-primary text-white">
         <div className="container">
+<<<<<<< HEAD
             <div className="max-w-4xl mx-auto bg-white/10 backdrop-blur-3xl rounded-[3rem] p-10 md:p-16 border border-white/20 relative overflow-hidden text-center transition-all duration-300 hover:border-secondary/30 hover:shadow-2xl hover:shadow-secondary/20">
+=======
+          <div className="max-w-4xl mx-auto bg-white/10 backdrop-blur-3xl rounded-[3rem] p-10 md:p-16 border border-white/20 relative overflow-hidden text-center">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
             <div className="relative z-10">
               <Mail className="h-10 w-10 text-secondary mx-auto mb-6" />
               <h2 className="text-3xl md:text-5xl font-bold mb-6 font-serif">Stay Ahead in Finance</h2>

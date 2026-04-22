@@ -14,6 +14,13 @@ const businessLinks = [
   { label: "Corporate Solutions", to: "/corporate" },
   { label: "Agency & POS", to: "/agency" },
   { label: "SME Funding", to: "/loans" },
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+  { label: "Payroll Control", to: "/corporate" },
+>>>>>>> ee41f2a27cde2f73727980a155dde8e972088d82
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
 ];
 
 const companyLinks = [
@@ -27,8 +34,18 @@ const companyLinks = [
 const legalLinks = [
   { label: "Privacy Policy", to: "/privacy" },
   { label: "Terms of Service", to: "/terms" },
+<<<<<<< HEAD
   { label: "Cookie Policy", to: "/cookies" },
   { label: "Compliance", to: "/compliance" },
+=======
+<<<<<<< HEAD
+  { label: "Cookie Policy", to: "/cookies" },
+  { label: "Compliance", to: "/compliance" },
+=======
+  { label: "Cookie Policy", to: "/privacy" },
+  { label: "Compliance", to: "/contact" },
+>>>>>>> ee41f2a27cde2f73727980a155dde8e972088d82
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
 ];
 
 export function PublicFooter() {
@@ -54,7 +71,15 @@ export function PublicFooter() {
 
           <div>
             <h4 className="font-bold text-white mb-8 text-xs uppercase tracking-[0.2em] relative inline-block">
+<<<<<<< HEAD
               Personal Banking
+=======
+<<<<<<< HEAD
+              Personal Banking
+=======
+              Personal
+>>>>>>> ee41f2a27cde2f73727980a155dde8e972088d82
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <span className="absolute -bottom-2 left-0 w-8 h-0.5 bg-primary" />
             </h4>
             <ul className="space-y-4">
@@ -71,7 +96,15 @@ export function PublicFooter() {
 
           <div>
             <h4 className="font-bold text-white mb-8 text-xs uppercase tracking-[0.2em] relative inline-block">
+<<<<<<< HEAD
               Business Banking
+=======
+<<<<<<< HEAD
+              Business Banking
+=======
+              Business
+>>>>>>> ee41f2a27cde2f73727980a155dde8e972088d82
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <span className="absolute -bottom-2 left-0 w-8 h-0.5 bg-secondary" />
             </h4>
             <ul className="space-y-4">
@@ -105,7 +138,15 @@ export function PublicFooter() {
 
           <div>
             <h4 className="font-bold text-white mb-8 text-xs uppercase tracking-[0.2em] relative inline-block">
+<<<<<<< HEAD
               Legal
+=======
+<<<<<<< HEAD
+              Legal
+=======
+              Institutional
+>>>>>>> ee41f2a27cde2f73727980a155dde8e972088d82
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <span className="absolute -bottom-2 left-0 w-8 h-0.5 bg-secondary" />
             </h4>
             <ul className="space-y-4">

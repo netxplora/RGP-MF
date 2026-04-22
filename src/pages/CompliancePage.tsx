@@ -56,7 +56,11 @@ const CompliancePage = () => (
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {complianceAreas.map((area, idx) => (
+<<<<<<< HEAD
             <div key={idx} className="bg-card p-8 rounded-3xl border border-border hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20 transition-all duration-300">
+=======
+            <div key={idx} className="bg-card p-8 rounded-3xl border border-border hover:border-primary/50 transition-colors">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <div className="h-14 w-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
                 <area.icon className="h-7 w-7 text-primary" />
               </div>

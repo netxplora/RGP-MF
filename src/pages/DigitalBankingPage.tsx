@@ -32,7 +32,11 @@ const DigitalBankingPage = () => (
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {features.map(({ icon: Icon, title, description }) => (
+<<<<<<< HEAD
             <div key={title} className="bg-card rounded-xl p-8 border transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+            <div key={title} className="bg-card rounded-xl p-8 border hover:shadow-xl transition-all duration-300">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6">
                 <Icon className="h-6 w-6 text-primary" />
               </div>
@@ -110,7 +114,11 @@ const DigitalBankingPage = () => (
               badge: "Essential"
             }
           ].map((ch) => (
+<<<<<<< HEAD
             <div key={ch.title} className="bg-card rounded-2xl p-8 border border-border/50 relative transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+            <div key={ch.title} className="bg-card rounded-2xl p-8 border border-border/50 relative">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               {ch.badge && <span className="absolute top-4 right-4 text-[10px] font-bold uppercase tracking-wider bg-secondary text-primary px-2 py-0.5 rounded-full">{ch.badge}</span>}
               <div className="h-14 w-14 rounded-2xl bg-primary text-white flex items-center justify-center mb-6">
                 <ch.icon size={28} />

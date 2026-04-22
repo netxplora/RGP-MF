@@ -24,7 +24,11 @@ const LoansPage = () => (
       <div className="container">
         <div className="grid md:grid-cols-2 gap-8">
           {loanTypes.map(({ icon: Icon, title, description, features }) => (
+<<<<<<< HEAD
             <div key={title} className="bg-card rounded-xl p-8 border transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+            <div key={title} className="bg-card rounded-xl p-8 border">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4"><Icon className="h-6 w-6 text-primary" /></div>
               <h3 className="text-2xl font-bold text-foreground mb-2">{title}</h3>
               <p className="text-muted-foreground mb-6">{description}</p>
@@ -66,7 +70,11 @@ const LoansPage = () => (
               At RGP MF, we don't just lend money—we invest in your potential. Whether you're a market trader looking to restock or a tech entrepreneur expanding your team, our loan products are designed with your reality in mind.
             </p>
             <div className="space-y-4">
+<<<<<<< HEAD
               <div className="p-6 bg-surface rounded-2xl border border-primary/10 transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20 hover:-translate-y-1">
+=======
+              <div className="p-6 bg-surface rounded-2xl border border-primary/10 transition-transform hover:-translate-y-1">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                 <h4 className="font-bold text-primary mb-1">Impact Highlight</h4>
                 <p className="text-sm text-muted-foreground">In 2023, RGP MF disbursed over ₦500 Million in micro-loans to women-led small businesses across Rivers State, supporting over 2,500 new jobs.</p>
               </div>
@@ -95,7 +103,11 @@ const LoansPage = () => (
             { step: "03", title: "Assessment", desc: "Our team reviews your application with a human-centered approach." },
             { step: "04", title: "Disbursement", desc: "Once approved, funds are paid directly into your RGP MF account." }
           ].map((item) => (
+<<<<<<< HEAD
             <div key={item.step} className="relative p-8 bg-white/5 rounded-2xl border border-white/10 backdrop-blur-sm transition-all duration-300 hover:border-secondary/30 hover:shadow-2xl hover:shadow-secondary/20">
+=======
+            <div key={item.step} className="relative p-8 bg-white/5 rounded-2xl border border-white/10 backdrop-blur-sm">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <div className="text-4xl font-black text-secondary mb-4 opacity-50">{item.step}</div>
               <h3 className="text-xl font-bold mb-2">{item.title}</h3>
               <p className="text-sm text-white/60 leading-relaxed">{item.desc}</p>

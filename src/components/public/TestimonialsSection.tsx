@@ -31,7 +31,11 @@ export function TestimonialsSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {testimonials.map(({ name, role, text, image }) => (
+<<<<<<< HEAD
             <div key={name} className="bg-card rounded-2xl p-8 border shadow-sm flex flex-col h-full transition-all duration-300 hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20">
+=======
+            <div key={name} className="bg-card rounded-2xl p-8 border shadow-sm flex flex-col h-full hover:shadow-md transition-shadow">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
               <div className="flex items-center gap-4 mb-6">
                 <div className="h-14 w-14 rounded-full overflow-hidden border-2 border-primary/10 shadow-inner shrink-0">
                   <img src={image} alt={name} className="w-full h-full object-cover" loading="lazy" />

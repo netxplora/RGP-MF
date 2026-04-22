@@ -58,7 +58,11 @@ export function FeaturesSection() {
             <Link 
               key={title} 
               to={link}
+<<<<<<< HEAD
               className="group bg-white p-10 rounded-[2.5rem] border border-border/50 shadow-sm hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20 transition-all duration-300 relative flex flex-col justify-between"
+=======
+              className="group bg-white p-10 rounded-[2.5rem] border border-border/50 shadow-sm hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300 relative flex flex-col justify-between"
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
             >
               <div>
                 <div className="h-14 w-14 rounded-2xl bg-primary/5 flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-300">

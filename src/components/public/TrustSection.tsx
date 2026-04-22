@@ -42,7 +42,11 @@ export function TrustSection() {
             
             <div className="grid grid-cols-2 gap-6 relative z-10">
               <div className="space-y-6 lg:translate-y-12">
+<<<<<<< HEAD
                 <div className="bg-white p-10 rounded-[2.5rem] border shadow-2xl shadow-primary/5 flex flex-col items-center text-center group hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20 transition-all duration-300">
+=======
+                <div className="bg-white p-10 rounded-[2.5rem] border shadow-2xl shadow-primary/5 flex flex-col items-center text-center group hover:border-primary/50 transition-colors">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                   <div className="h-16 w-16 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center mb-6">
                     <CheckCircle className="h-8 w-8" />
                   </div>
@@ -62,7 +66,11 @@ export function TrustSection() {
                   <div className="text-[10px] font-bold text-white/70 uppercase tracking-widest">Trusted Clients</div>
                 </div>
                 
+<<<<<<< HEAD
                 <div className="bg-white p-10 rounded-[2.5rem] border shadow-2xl shadow-primary/5 flex flex-col items-center text-center group hover:border-secondary/30 hover:shadow-xl hover:shadow-secondary/20 transition-all duration-300">
+=======
+                <div className="bg-white p-10 rounded-[2.5rem] border shadow-2xl shadow-primary/5 flex flex-col items-center text-center group hover:border-primary/50 transition-colors">
+>>>>>>> f0a19fc4d18dcf30ca06a432fc8e848784ba798e
                   <div className="h-16 w-16 rounded-full bg-blue-50 text-primary flex items-center justify-center mb-6">
                     <Lock className="h-8 w-8" />
                   </div>
